@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.suo
+*.log
+*.db
+*.sqlite
+Dockerfile
+docker-compose.override.yml
